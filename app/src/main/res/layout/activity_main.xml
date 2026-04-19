@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/name"
+        android:hint="Nom"/>
+
+    <EditText
+        android:id="@+id/email"
+        android:hint="Email"/>
+
+    <EditText
+        android:id="@+id/phone"
+        android:hint="Téléphone"/>
+
+    <RadioGroup android:id="@+id/radioGroup">
+        <RadioButton android:id="@+id/rb1" android:text="Manager"/>
+        <RadioButton android:id="@+id/rb2" android:text="Développeur"/>
+        <RadioButton android:id="@+id/rb3" android:text="Stagiaire"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:text="AJOUTER À LA BASE"/>
+
+    <Button
+        android:id="@+id/btnView"
+        android:text="VOIR BASE"/>
+
+</LinearLayout>

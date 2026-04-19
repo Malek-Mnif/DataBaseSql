@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">DataBaseSql</string>
+    <string name="rechercher_par_nom">Rechercher par nom</string>
+    <string name="retour">RETOUR</string>
+    <string name="voici_le_contenu_de_la_base">Voici le contenu de la base</string>
+</resources>
